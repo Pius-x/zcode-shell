@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 白色 Z 主体 -->
+    <path
+        android:fillColor="#F2F1F5"
+        android:pathData="M34.47,33.63 L67.65,33.63 Q69.75,33.63 69.75,36.57 L69.75,40.77 Q69.75,42.87 68.07,42.87 L47.07,63.87 L53.37,63.87 L66.21,73.11 L33.84,73.11 Q31.95,73.11 31.95,70.59 L31.95,65.97 Q31.95,63.87 34.05,63.87 L54.84,42.87 L36.57,42.87 L31.95,35.31 Q31.95,33.63 34.47,33.63 Z" />
+
+    <!-- 青色斜条（渐变为青-蓝-青） -->
+    <group
+        android:pivotX="65.6"
+        android:pivotY="66.1"
+        android:rotation="35.1">
+        <path
+            android:pathData="M57.05,62.6 L74.15,62.6 Q76.75,62.6 76.75,65.2 L76.75,67.0 Q76.75,69.6 74.15,69.6 L57.05,69.6 Q54.45,69.6 54.45,67.0 L54.45,65.2 Q54.45,62.6 57.05,62.6 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="54.45"
+                    android:startY="66.1"
+                    android:endX="76.75"
+                    android:endY="66.1"
+                    android:centerX="65.6"
+                    android:centerY="66.1"
+                    android:startColor="#4CF6FF"
+                    android:centerColor="#03AEFD"
+                    android:endColor="#4CF6FF"
+                    android:type="linear" />
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

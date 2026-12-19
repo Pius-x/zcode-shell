@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZCode</string>
+    <string name="config_title">全屏链接</string>
+    <string name="config_hint">https://zcode.z.ai/remote/v4?sid=…&amp;mid=…</string>
+    <string name="open">打开</string>
+</resources>
